@@ -2,6 +2,8 @@
 NW Hackcamp project 2023 by CodingFunnels team.
 More information: https://devpost.com/software/lostonboard
 
+> **Context:** hackathon prototype built by a student team in November 2023. It is a test project, not production code, and it is not maintained. The accounts in `json_files/Users.json` are test data.
+
 
 # Lost on Board
 
@@ -24,10 +26,8 @@ Many public transit users face challenges in efficiently recovering lost items d
 - Design and MVP Demonstration: Figma
 
 ## Installation and Usage
-[Instructions on how to install and use the application.]
-
-## Contributing
-[Guidelines for contributing to the project.]
-
-## License
-License information.
+```bash
+pip install flask
+python app.py
+```
+Then open http://127.0.0.1:5000.
